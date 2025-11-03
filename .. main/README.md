@@ -11,6 +11,6 @@ Team Member: Menaga E
 
 Team Member: Roshini R
 
-Servicenow Instance:
+Servicenow Instance:https://dev284127.service-now.com/login.do?user_name=admin&sys_action=sysverb_login&user_password=Ov11CzsBG*%3Dp
 
-Demo Video Link:
+Demo Video Link:https://drive.google.com/file/d/1n1PuoFvDhsd3rGeCpi-rOZePcok7Fnbg/view?usp=sharing
